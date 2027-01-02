@@ -5,10 +5,10 @@
  */
 // 같은 주소의 다른 폴더에 올린 앱과 섞이지 않게 폴더까지 넣는다
 const PREFIX = `uri-home-money ${self.registration.scope} `
-const CACHE = `${PREFIX}1c8beaf97d84`
-const FILES = ["./apple-touch-icon.png","./assets/archivo-latin-wdth-normal-BiZWqQLQ.woff2","./assets/index-BpiVr3Xs.js","./assets/index-CPltvrxk.css","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./icon.svg","./","./manifest.webmanifest"]
+const CACHE = `${PREFIX}ecf3c24eda14`
+const FILES = ["./apple-touch-icon.png","./assets/archivo-latin-wdth-normal-BiZWqQLQ.woff2","./assets/index-Bo9ul1Sb.css","./assets/index-DAVxikHs.js","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./icon.svg","./","./manifest.webmanifest"]
 /** 첫 화면이 불러오는 파일 */
-const ENTRIES = ["assets/index-BpiVr3Xs.js","assets/index-CPltvrxk.css"]
+const ENTRIES = ["assets/index-Bo9ul1Sb.css","assets/index-DAVxikHs.js"]
 
 /**
  * 모두 받았을 때만 성공한다. 올린 직후에는 서버가 옛 첫 화면을 줄 때가 있는데, 그대로 두면
